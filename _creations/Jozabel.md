@@ -21,7 +21,8 @@ tags:
 
 <br><br>
 
-*Traduction libre en français de la chanson « Jezebel » de Depeche Mode.  
+Création vidéo personnelle - montage, sélection des images et composition visuelle réalisés par mes soins, sur la musique « Jezebel » de Depeche Mode.
+*Traduction libre en français de la chanson
 Paroles dans la vidéo. Cliquer pour agrandir la vidéo*
 
 ## Jezabel
