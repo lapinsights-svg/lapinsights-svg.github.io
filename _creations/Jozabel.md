@@ -20,7 +20,8 @@ tags:
 
 <br><br>
 
-*Traduction libre en français de la chanson « Jezebel » de Depeche Mode.*
+*Traduction libre en français de la chanson « Jezebel » de Depeche Mode. 
+Paroles dans la vidéo*
 
 ## Jezabel
 
