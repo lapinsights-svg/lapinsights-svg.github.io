@@ -24,7 +24,7 @@ tags:
 
 ## Jezabel
 
-* On t'appelle Jezabel  
+On t'appelle Jezabel  
 Dès que nous entrons quelque part,  
 On dit que tu iras droit en enfer,  
 Pour tes folies, tes péchés sans pudeur,  
@@ -48,8 +48,9 @@ Quand les hommes passent près de toi,
 Ils prétendent savoir,  
 Lire dans tes yeux le désir,  
 Deviner ce que tu ressens vraiment,  
-Mais ils ne voient pas ce qui me fascine en toi. *
+Mais ils ne voient pas ce qui me fascine en toi. 
 
+* * * * * * * * * * *
 
 <br>
 <br>
@@ -81,13 +82,14 @@ Reconnaître l'autre dans ce qu'il a d'irréductiblement singulier.
 
 Il y a dans cet amour une forme de liberté,  
 mais aussi une vulnérabilité.  
-Car aimer véritablement, c'est accepter de ne pas maîtriser le chemin de l'autre,  
+Car aimer véritablement,  
+c'est accepter de ne pas maîtriser le chemin de l'autre,  
 ni de savoir où les chemins se rejoindront.
 
 <br>
 
 Ces images et cette musique racontent quelque chose de cette expérience.  
-Non pas une promesse, ni une revendication,  
+Ni une promesse, ni une revendication,  
 mais la trace d'un sentiment qui existe pleinement.
 
 <br>
