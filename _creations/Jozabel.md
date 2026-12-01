@@ -22,8 +22,8 @@ tags:
 <br><br>
 
 Création vidéo personnelle - montage, sélection des images et composition visuelle réalisés par mes soins, sur la musique « Jezebel » de Depeche Mode.
-*Traduction libre en français de la chanson
-Paroles dans la vidéo. Cliquer pour agrandir la vidéo*
+*Traduction libre en français de la chanson.  
+Paroles dans la vidéo. Cliquer pour agrandir la vidéo*  
 
 ## Jezabel
 
