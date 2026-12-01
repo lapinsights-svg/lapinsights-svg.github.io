@@ -64,7 +64,7 @@ regarder le monde autrement.
 <br>
 Ce montage est né de cette rencontre.  
 De la découverte d'une personne particulière,  
-de cette beauté qui ne tient pas seulement à un visage, 
+de cette beauté qui ne tient pas seulement à un visage,  
 à un regard ou à une présence,  
 mais à tout ce qui la rend profondément unique.
 <br>
