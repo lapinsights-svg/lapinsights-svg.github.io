@@ -54,8 +54,6 @@ Deviner ce que tu ressens vraiment,
 Mais ils ne voient pas ce qui me fascine en toi. 
 
 * * * * * * * * * * *
-
-<br>
 <br>
 
 Note :
@@ -63,9 +61,7 @@ Note :
 Il existe des rencontres qui déplacent quelque chose en nous.  
 Des êtres dont la singularité nous touche au point de nous faire  
 regarder le monde autrement.  
-
 <br>
-
 Ce montage est né de cette rencontre.  
 De la découverte d'une personne particulière,  
 de cette beauté qui ne tient pas seulement à un visage, 
