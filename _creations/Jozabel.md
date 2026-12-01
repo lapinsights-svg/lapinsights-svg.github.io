@@ -22,7 +22,7 @@ tags:
 <br><br>
 
 *Traduction libre en français de la chanson « Jezebel » de Depeche Mode.  
-Paroles dans la vidéo*
+Paroles dans la vidéo. Cliquer pour agrandir la vidéo*
 
 ## Jezabel
 
