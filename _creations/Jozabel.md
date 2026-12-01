@@ -70,32 +70,24 @@ De la découverte d'une personne particulière,
 de cette beauté qui ne tient pas seulement à un visage, 
 à un regard ou à une présence,  
 mais à tout ce qui la rend profondément unique.
-
 <br>
-
 Jezebel accompagne ici une certaine idée de l'amour :  
 celle qui laisse à l'autre sa liberté d'être,  
 qui accueille ses contradictions, ses ombres, ses élans et ses mystères.  
 Aimer sans vouloir enfermer.  
 Désirer sans posséder.  
 Reconnaître l'autre dans ce qu'il a d'irréductiblement singulier.
-
 <br>
-
 Il y a dans cet amour une forme de liberté,  
 mais aussi une vulnérabilité.  
 Car aimer véritablement,  
 c'est accepter de ne pas maîtriser le chemin de l'autre,  
 ni de savoir où les chemins se rejoindront.
-
 <br>
-
 Ces images et cette musique racontent quelque chose de cette expérience.  
 Ni une promesse, ni une revendication,  
 mais la trace d'un sentiment qui existe pleinement.
-
 <br>
-
 La liberté d'aimer quelqu'un pour ce qu'il est.   
 Et de considérer cette rencontre comme précieuse,  
 quelles que soient les formes que la vie lui donnera.
