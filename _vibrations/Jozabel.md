@@ -1,7 +1,7 @@
 ---
 title: "Jozabel"
 date: 2026-12-01
-categories: vibrations
+categories: creations
 resume: "Une ode à la liberté d'aimer, de désirer et d'être soi."
 og_image: /statics/images/creations/jozabel.webp
 tags:
