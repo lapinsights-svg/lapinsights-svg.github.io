@@ -1,7 +1,8 @@
 ---
 layout: default
 title: "Vibrations"
-published: false
+published: true
+permalink: /vibrations/
 categories: vibrations
 ---
 # Vibrations — espace en préparation
