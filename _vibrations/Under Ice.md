@@ -45,8 +45,7 @@ qui se tient en dessous.
 Il y a une forme de solitude dans cet univers, mais pas une solitude paisible.  
 Plutôt celle d'un monde dont on aurait perdu les repères.  
 
-Je ne cherche pas à raconter littéralement la chanson ni à en proposer  
-une illustration. J'ai plutôt envie d'en prolonger les sensations,   
+J'ai eu envie de prolonger les sensations qui émergent,   
 de leur donner une forme visuelle.  
 Une femme immergée, des paysages gelés, des apparitions,  
 des mouvements presque imperceptibles.  
