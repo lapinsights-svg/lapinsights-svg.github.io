@@ -1,9 +1,8 @@
 ---
 categories: vibrations
 date: 2026-12-06
-og_image: /statics/images/creations/under-ice.webp
-resume: Une création vidéo inspirée par l'atmosphère glaciale et
-  mystérieuse de Under Ice, entre immobilité apparente, mouvement
+og_image: /statics/images/vibrations/under-ice.webp
+resume: "vidéo inspirée par l'atmosphère glaciale et mystérieuse de Under Ice"
   invisible et monde sous la surface.
 tags:
 - Kate Bush
@@ -12,7 +11,7 @@ tags:
 - musique
 - glace
 - atmosphère
-title: Under Ice --- Kate Bush
+title: "Under Ice, Kate Bush"
 ---
 
 <video controls autoplay muted loop playsinline 
