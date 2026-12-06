@@ -48,7 +48,8 @@ Plutôt celle d'un monde dont on aurait perdu les repères.
 Je ne cherche pas à raconter littéralement la chanson ni à en proposer  
 une illustration. J'ai plutôt envie d'en prolonger les sensations,   
 de leur donner une forme visuelle.  
-Une femme immergée, des paysages gelés, des apparitions, des mouvements presque imperceptibles.  
+Une femme immergée, des paysages gelés, des apparitions,  
+des mouvements presque imperceptibles.  
 Des images qui laissent une place à l'interprétation.
 
 Ce qui m'attire dans *Under Ice*, c'est peut-être cette frontière incertaine  
