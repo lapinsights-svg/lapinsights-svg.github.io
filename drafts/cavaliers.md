@@ -57,9 +57,9 @@ Car il arrive, au milieu du tumulte du monde,
 qu'un regard s'arrête sur un autre   
 et y découvre une singularité que rien ne semblait annoncer.
 
-Une attention dans un geste, une sensibilité dans une parole, une force
-tranquille au milieu de l'épreuve.  
-Ce qui était ordinaire aux yeux de tous devient soudain remarquable  
+Une attention dans un geste, une sensibilité dans une parole,  
+une force tranquille au milieu de l'épreuve.  
+Ce qui était ordinaire aux yeux de tous devient soudain remarquable   
 pour celui qui sait voir.
 
 Ainsi commence l'œuvre du premier cavalier.
