@@ -45,15 +45,16 @@ Le dernier ne connaît aucune chaîne.
 
 On les nomme la Reconnaissance, la Résonance, le Trouble et la Liberté.
 
-## 1. La Reconnaissance --- Celui qui porte le miroir
+## 1. La Reconnaissance --- Celui qui porte le miroir.  
 
-Le premier cavalier chevauche un cheval blanc, dont la crinière
-recueille les dernières lumières du jour. À son côté pend un miroir
-d'argent, dont la surface ne reflète ni les visages ni les apparences,
+Le premier cavalier chevauche un cheval blanc, dont la crinière   
+recueille les dernières lumières du jour.  
+À son côté pend un miroir d'argent,  
+dont la surface ne reflète ni les visages ni les apparences,  
 mais ce qui demeure caché sous les gestes ordinaires.
 
 Car il arrive, au milieu du tumulte du monde,  
-qu'un regard s'arrête sur un autre  
+qu'un regard s'arrête sur un autre   
 et y découvre une singularité que rien ne semblait annoncer.
 
 Une attention dans un geste, une sensibilité dans une parole, une force
