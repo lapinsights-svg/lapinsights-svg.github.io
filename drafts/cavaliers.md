@@ -207,18 +207,12 @@ Ainsi, les anciens enseignaient-ils que l'amour n'est pas la conquête
 d'un royaume, mais la naissance d'un territoire nouveau, que deux êtres   
 découvrent peu à peu.
 
-Il ne s'agit pas de devenir une seule âme, ni de renoncer à ce qui  
-faisait de chacun un être singulier. Il s'agit de trouver cette manière  
-rare d'avancer côte à côte, de conserver sa liberté tout en partageant  
-ses rêves.
+Il s'agit de trouver cette manière rare d'avancer côte à côte,  
+de conserver sa liberté tout en partageant ses rêves.
 
 Au-delà des forêts, des montagnes et des anciennes murailles,  
 une demeure attend peut-être ceux qui auront appris à se reconnaître,  
 à s'entendre, à se désirer et à se choisir.
-
-**Car certaines rencontres ne sont pas faites pour demeurer au seuil des  
-possibles. Elles portent en elles la promesse d'un lieu où deux chemins,  
-longtemps distincts, finiront par n'en former qu'un.**
 
 ---
 
