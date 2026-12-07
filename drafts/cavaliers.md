@@ -25,9 +25,8 @@ title: "Les Quatre Cavaliers de l'Amour"
 
 ## Prologue --- La légende des quatre cavaliers
 
-Il est raconté, dans les livres anciens que l'on ne consulte qu'à la
-lumière des chandelles, que quatre cavaliers parcourent les terres du
-cœur.
+Il est raconté, dans les livres anciens que l'on ne consulte qu'à la  
+lumière des chandelles, que quatre cavaliers parcourent les terres du cœur. 
 
 Nul ne sait depuis combien de siècles ils chevauchent.  
 Certains prétendent qu'ils apparurent au premier regard échangé entre deux êtres.  
@@ -53,8 +52,9 @@ recueille les dernières lumières du jour. À son côté pend un miroir
 d'argent, dont la surface ne reflète ni les visages ni les apparences,
 mais ce qui demeure caché sous les gestes ordinaires.
 
-Car il arrive, au milieu du tumulte du monde, qu'un regard s'arrête sur
-un autre et y découvre une singularité que rien ne semblait annoncer.
+Car il arrive, au milieu du tumulte du monde,  
+qu'un regard s'arrête sur un autre  
+et y découvre une singularité que rien ne semblait annoncer.
 
 Une attention dans un geste, une sensibilité dans une parole, une force
 tranquille au milieu de l'épreuve.  
@@ -63,11 +63,11 @@ pour celui qui sait voir.
 
 Ainsi commence l'œuvre du premier cavalier.
 
-Il ne donne pas la connaissance entière, car aucune âme ne se livre en
-un seul instant. Il révèle seulement qu'une présence mérite que l'on s'y
-attarde.
+Il ne donne pas la connaissance entière,  
+car aucune âme ne se livre en un seul instant.  
+Il révèle seulement qu'une présence mérite que l'on s'y attarde.
 
-Être reconnu, c'est parfois éprouver cette étrange sensation de n'avoir
+Être reconnu, c'est parfois éprouver cette étrange sensation de n'avoir  
 plus besoin de se dissimuler.  
 Quelqu'un a vu au-delà des apparences, et son regard ne s'est pas détourné.
 
@@ -95,7 +95,7 @@ les différences ne sont plus des obstacles.
 Il n'est nul besoin de porter un masque pour être entendu.  
 Chacun peut déposer ses armes et laisser paraître ce qu'il est.  
 
-La Résonance n'est pas la fusion de deux âmes. Elle est leur accord. 
+La Résonance n'est pas la fusion de deux âmes. Elle est leur accord.  
 Deux êtres demeurent distincts, mais quelque chose circule entre eux  
 avec une telle aisance que la distance semble perdre son pouvoir.
 
@@ -107,13 +107,13 @@ Le deuxième cavalier murmure :
 
 Le troisième cavalier apparaît lorsque le soir descend sur les terres.  
 
-Son cheval est couleur de braise. Derrière lui, les roses s'ouvrent dans  
+Son cheval est couleur de braise. Derrière lui, les roses s'ouvrent dans   
 les jardins obscurs et leurs pétales rouges s'élèvent au passage du vent.
 
 Il est celui qui réveille ce que les deux premiers ont rendu possible.
 
 Car la reconnaissance peut émouvoir, la résonance rapprocher,   
-mais il existe une autre force, plus indocile, qui donne à la rencontre  
+mais il existe une autre force, plus indocile, qui donne à la rencontre   
 sa dimension charnelle.
 
 Un regard qui s'attarde. Une présence qui trouble le calme.  
@@ -153,7 +153,7 @@ Mais la liberté possède une dimension plus lumineuse encore :
 elle rend le choix possible.
 
 Quelle valeur aurait un engagement que l'on n'aurait pas librement choisi ?  
-Quelle profondeur aurait une promesse prononcée sous la contrainte ?
+Quelle profondeur aurait une promesse prononcée sous la contrainte ?  
 
 Le quatrième cavalier ne cherche pas à séparer les êtres.  
 Il écarte les chaînes qui les empêcheraient de se rejoindre véritablement.
@@ -167,7 +167,7 @@ Le quatrième cavalier murmure :
 
 ## 5. La Cinquième Force --- Celle qui bâtit l'avenir
 
-Les anciens récits parlent enfin d'une force qui ne chevauche pas avec  
+Les anciens récits parlent enfin d'une force qui ne chevauche pas avec   
 les quatre autres.
 
 Elle ne porte ni miroir, ni emblème, ni arme.  
@@ -176,8 +176,8 @@ destinée à éclairer les chemins encore invisibles.
 
 On la nomme la Responsabilité.
 
-Car les sentiments, même les plus puissants, ont besoin de prendre forme
-dans le monde. Il faut du temps, des paroles, des décisions et du
+Car les sentiments, même les plus puissants, ont besoin de prendre forme  
+dans le monde. Il faut du temps, des paroles, des décisions et du  
 courage pour transformer une rencontre en histoire,  
 puis une histoire en existence partagée.
 
@@ -196,19 +196,17 @@ Parfois, le feu s'allume avant que les âmes aient pleinement compris ce qui les
 Et parfois, la liberté doit ouvrir la voie avant que deux êtres   
 puissent envisager de bâtir ensemble.
 
-Mais lorsqu'ils avancent dans la même direction, ils composent une force
-singulière.
+Mais lorsqu'ils avancent dans la même direction, ils composent une force singulière.
 
 La Reconnaissance apprend à voir.  
 La Résonance apprend à entendre.  
 Le Trouble apprend à désirer.  
 La Liberté apprend à choisir.
+ 
+Et la Responsabilité donne à ce choix la possibilité de devenir une réalité.  
 
-Et la Responsabilité donne à ce choix la possibilité de devenir une  
-réalité.
-
-Ainsi, les anciens enseignaient-ils que l'amour n'est pas la conquête  
-d'un royaume, mais la naissance d'un territoire nouveau, que deux êtres  
+Ainsi, les anciens enseignaient-ils que l'amour n'est pas la conquête   
+d'un royaume, mais la naissance d'un territoire nouveau, que deux êtres   
 découvrent peu à peu.
 
 Il ne s'agit pas de devenir une seule âme, ni de renoncer à ce qui  
