@@ -12,6 +12,15 @@ tags:
 title: "Les Quatre Cavaliers de l'Amour"
 ---
 
+
+<video controls autoplay muted loop playsinline 
+       style="width:100%; max-width:480px; border-radius:12px; display:block; margin:auto;">
+  <source src="https://pub-914b23d6d66941e0912cc9a09679bec4.r2.dev/cavaliers5.mp4" type="video/mp4">
+  Votre navigateur ne peut pas lire cette vidéo.
+</video>
+
+<br><br>
+
 # Les Quatre Cavaliers de l'Amour
 
 ## Prologue --- La légende des quatre cavaliers
