@@ -153,9 +153,6 @@ C'est lui offrir un espace où il peut être pleinement lui-même.
 Mais la liberté possède une dimension plus lumineuse encore :  
 elle rend le choix possible.
 
-Quelle valeur aurait un engagement que l'on n'aurait pas librement choisi ?  
-Quelle profondeur aurait une promesse prononcée sous la contrainte ?  
-
 Le quatrième cavalier ne cherche pas à séparer les êtres.  
 Il écarte les chaînes qui les empêcheraient de se rejoindre véritablement.
 
