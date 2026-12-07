@@ -74,7 +74,7 @@ Quelqu'un a vu au-delà des apparences, et son regard ne s'est pas détourné.
 
 Le premier cavalier murmure :
 
-**« Je t'ai vue. Et je voudrais te découvrir encore. »**
+**"Je t'ai vue. Et je voudrais te découvrir encore."*
 
 ## 2. La Résonance --- Celui qui entend les échos
 
@@ -102,7 +102,7 @@ avec une telle aisance que la distance semble perdre son pouvoir.
 
 Le deuxième cavalier murmure :
 
-**« Je t'entends. Et dans ta voix, quelque chose répond à la mienne. »**
+**"Je t'entends. Et dans ta voix, quelque chose répond à la mienne."**
 
 ## 3. Le Trouble --- Celui qui chevauche dans les flammes
 
@@ -131,7 +131,7 @@ et de découvrir une intimité nouvelle.
 
 Le troisième cavalier murmure :
 
-**« Tu m'éveilles. Et je désire marcher plus près de toi. »**
+**"Tu m'éveilles. Et je désire marcher plus près de toi."**
 
 ## 4. La Liberté --- Celui qui ouvre les chemins
 
@@ -161,7 +161,7 @@ tout en construisant un horizon commun.
 
 Le quatrième cavalier murmure :
 
-**« Sois libre. Et choisis de construire avec moi. »**
+**"Sois libre. Et choisis de construire avec moi."**
 
 ## 5. La Cinquième Force --- Celle qui bâtit l'avenir
 
