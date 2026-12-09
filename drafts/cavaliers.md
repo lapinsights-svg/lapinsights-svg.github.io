@@ -1,7 +1,7 @@
 ---
 categories: creations
 date: 2026-12-10
-og_image: /statics/images/vibrations/cavaliers.webp
+og_image: /statics/images/creations/cavaliers.webp
 resume: "Reconnaissance, résonance, trouble et liberté."
 tags:
 - amour
