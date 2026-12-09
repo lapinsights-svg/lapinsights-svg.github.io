@@ -15,7 +15,7 @@ og_image: /statics/images/vibrations/under-ice.webp
 
 <video controls autoplay muted loop playsinline 
        style="width:100%; max-width:480px; border-radius:12px; display:block; margin:auto;">
-  <source src="https://pub-914b23d6d66941e0912cc9a09679bec4.r2.dev/Under%20Ice.mp4" type="video/mp4">
+  <source src="https://pub-914b23d6d66941e0912cc9a09679bec4.r2.dev/Under-Ice.mp4" type="video/mp4">
   Votre navigateur ne peut pas lire cette vidéo.
 </video>
 
