@@ -25,8 +25,8 @@ title: "Les Quatre Cavaliers de l'Amour"
 
 ## Prologue --- La légende des quatre cavaliers
 
-Il est raconté, dans les livres anciens que l'on ne consulte qu'à la  
-lumière des chandelles, que quatre cavaliers parcourent les terres du cœur. 
+Dans les livres anciens que l'on ne consulte qu'à la lumière des chandelles,  
+il est raconté que quatre cavaliers parcourent les terres du cœur. 
 
 Nul ne sait depuis combien de siècles ils chevauchent.  
 Certains prétendent qu'ils apparurent au premier regard échangé entre deux êtres.  
@@ -36,7 +36,7 @@ les vastes contrées de l'existence.
 
 Ils ne sont ni ennemis ni rivaux.  
 Chacun possède son royaume, son emblème et son pouvoir.  
-Mais lorsque leurs chemins convergent, quelque chose de rare peut advenir.
+Mais lorsque leurs chemins convergent, une alchimie opère.
 
 Le premier porte un miroir.  
 Le deuxième entend les voix invisibles.  
