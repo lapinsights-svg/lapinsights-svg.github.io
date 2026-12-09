@@ -91,7 +91,7 @@ des terres voisines.
 
 Avec eux, les conversations deviennent des chemins ouverts.  
 Les idées se répondent, les silences trouvent leur place,  
-les différences ne sont plus des obstacles.  
+les différences ne sont pas des obstacles.  
 
 Il n'est nul besoin de porter un masque pour être entendu.  
 Chacun peut déposer ses armes et laisser paraître ce qu'il est.  
@@ -104,6 +104,7 @@ Le deuxième cavalier murmure :
 
 **"Je t'entends. Et dans ta voix, quelque chose répond à la mienne."**
 
+
 ## 3. Le Trouble --- Celui qui chevauche dans les flammes
 
 Le troisième cavalier apparaît lorsque le soir descend sur les terres.  
@@ -114,7 +115,7 @@ les jardins obscurs et leurs pétales rouges s'élèvent au passage du vent.
 Il est celui qui réveille ce que les deux premiers ont rendu possible.
 
 Car la reconnaissance peut émouvoir, la résonance rapprocher,   
-mais il existe une autre force, plus indocile, qui donne à la rencontre   
+mais cette autre force, plus indocile, donne à la rencontre   
 sa dimension charnelle.
 
 Un regard qui s'attarde. Une présence qui trouble le calme.  
@@ -131,7 +132,8 @@ et de découvrir une intimité nouvelle.
 
 Le troisième cavalier murmure :
 
-**"Tu m'éveilles. Et je désire marcher plus près de toi."**
+**"Tu m'éveilles. Et je désire marcher plus près de toi."**  
+
 
 ## 4. La Liberté --- Celui qui ouvre les chemins
 
@@ -163,6 +165,7 @@ Le quatrième cavalier murmure :
 
 **"Sois libre. Et choisis de construire avec moi."**
 
+
 ## 5. La Cinquième Force --- Celle qui bâtit l'avenir
 
 Les anciens récits parlent enfin d'une force qui ne chevauche pas avec   
@@ -184,7 +187,8 @@ Elle leur permet de donner corps à ce qu'ils ont découvert.
 
 Pas après pas, ce qui n'était d'abord qu'une possibilité devient un chemin.
 
-Et ce chemin peut conduire deux êtres vers une même demeure.
+Et ce chemin peut conduire deux êtres vers une même demeure.  
+
 
 ## Épilogue --- Là où les chemins se rejoignent
 
@@ -204,11 +208,8 @@ La Liberté apprend à choisir.
 Et la Responsabilité donne à ce choix la possibilité de devenir une réalité.  
 
 Ainsi, les anciens enseignaient-ils que l'amour n'est pas la conquête   
-d'un royaume, mais la naissance d'un territoire nouveau, que deux êtres   
-découvrent peu à peu.
-
-Il s'agit de trouver cette manière rare d'avancer côte à côte,  
-de conserver sa liberté tout en partageant ses rêves.
+d'un royaume, mais la naissance d'un territoire nouveau,  
+que deux êtres découvrent peu à peu.  
 
 Au-delà des forêts, des montagnes et des anciennes murailles,  
 une demeure attend peut-être ceux qui auront appris à se reconnaître,  
