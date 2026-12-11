@@ -121,8 +121,8 @@ Aimer sans enfermer.
 Désirer sans posséder.  
 Car la présence n'a de sens que si elle demeure libre.  
 
-L'oiseau blanc ne revient pas parce qu'on l'enferme.  
-Il revient parce qu'il reconnaît le lieu où il peut se poser sans renoncer au ciel.  
+L'oiseau blanc revient, non parce qu'on le séduit mais  
+parce qu'il reconnaît le lieu où il peut se poser sans renoncer au ciel.  
 
 Ainsi le quatrième cavalier enseigne que la liberté n'est pas l'opposé de l'amour.  
 Elle en est peut-être la plus haute épreuve.  
