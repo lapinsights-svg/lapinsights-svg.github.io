@@ -29,13 +29,13 @@ title: "Les Quatre Cavaliers de l'Amour"
 
 Il existe, dans les bibliothèques que le temps a oubliées,  
 un livre dont les pages ne s'ouvrent qu'à la tombée du jour.  
-On y raconte qu'aux heures où le monde bascule dans le silence,  
-quatre cavaliers quittent les terres de l'ombre pour parcourir  
+On y raconte qu'aux heures où le monde bascule dans le silence,   
+quatre cavaliers quittent les terres de l'ombre pour parcourir   
 les chemins secrets du cœur humain.
 Nul ne sait d'où ils viennent,  
 ni depuis combien de siècles ils chevauchent.
-Mais les anciens affirment que leur apparition n'est jamais fortuite :  
-ils se manifestent lorsque deux âmes, jusque-là étrangères, commencent à se reconnaître.
+Mais les anciens affirment que leur apparition n'est jamais fortuite :   
+ils se manifestent lorsque deux âmes, jusque-là étrangères, commencent à se reconnaître.   
 
 Le premier porte un miroir.  
 Le deuxième entend les voix de l'invisible.  
@@ -52,7 +52,8 @@ Le premier cavalier apparaît lorsque le jour abandonne les collines
 et que les dernières lueurs se retirent derrière les arbres.  
 
 Il arrive qu'au milieu de la multitude, un regard rencontre un autre regard.  
-Rien ne semble distinguer cet instant des autres, et pourtant une présence cesse soudain d'être anonyme.  
+Rien ne semble distinguer cet instant des autres,  
+et pourtant une présence cesse soudain d'être anonyme.  
 Une âme semble avoir été appelée par son nom véritable.  
 
 Le premier cavalier ne promet rien.  
@@ -66,10 +67,10 @@ Il murmure :
 
 ## 2. La Résonance — Les voix sous les étoiles
 
-Le deuxième cavalier chevauche lorsque la nuit est profonde  
-et que les étoiles semblent assez proches pour entendre les pensées des hommes.  
+Le deuxième cavalier chevauche lorsque la nuit est profonde   
+et que les étoiles semblent assez proches pour entendre les pensées des hommes.   
 
-Il connaît le mystère des êtres qui n'ont pas besoin de se traduire sans cesse.  
+Il connaît le mystère des êtres qui n'ont pas besoin de se traduire sans cesse.   
 
 
 Une pensée en appelle une autre.  
