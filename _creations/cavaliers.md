@@ -22,7 +22,7 @@ title: "Les Quatre Cavaliers de l'Amour"
 
 # Les Quatre Cavaliers de l'Amour
 
-## Prologue * Le Livre de la nuit
+## Prologue - Le Livre de la nuit
 
 Il existe, dans les bibliothèques que le temps a oubliées,  
 un livre dont les pages ne s'ouvrent qu'à la tombée du jour.  
@@ -43,7 +43,7 @@ On les appelle la Reconnaissance, la Résonance, le Trouble et la Liberté.
 Celui qui les rencontre ne traverse jamais tout à fait le monde de la même manière.  
 
 
-## 1. La Reconnaissance — Le miroir d'argent
+## 1. La Reconnaissance - Le miroir d'argent
 
 Le premier cavalier apparaît lorsque le jour abandonne les collines  
 et que les dernières lueurs se retirent derrière les arbres.  
@@ -62,7 +62,7 @@ Il murmure :
 **« Je t'ai reconnue dans la foule des êtres. Et depuis, mon regard cherche encore le tien. »**
 
 
-## 2. La Résonance — Les voix sous les étoiles
+## 2. La Résonance - Les voix sous les étoiles
 
 Le deuxième cavalier chevauche lorsque la nuit est profonde   
 et que les étoiles semblent assez proches pour entendre les pensées des hommes.   
@@ -86,7 +86,7 @@ Le deuxième cavalier murmure :
 **« Ta voix ne m'est pas étrangère. Elle réveille en moi un écho que je croyais perdu. »**
 
 
-## 3. Le Trouble — Le jardin des roses ardentes
+## 3. Le Trouble - Le jardin des roses ardentes
 
 Le troisième cavalier a un cheval couleur de braise.  
 
@@ -111,7 +111,7 @@ Le troisième cavalier murmure :
 **« Tu as réveillé en moi un feu que je ne savais pas attendre. »**
 
 
-## 4. La Liberté — L'oiseau des portes ouvertes
+## 4. La Liberté - L'oiseau des portes ouvertes
 
 Il garde une vérité que les amants oublient parfois :  
 aucune âme ne peut être retenue sans cesser d'être pleinement elle-même.  
@@ -134,7 +134,7 @@ Il murmure :
 **« Je voudrais être le lieu où ta liberté choisit de demeurer. »**
 
 
-## 5. La Cinquième Force — La demeure invisible
+## 5. La Cinquième Force - La demeure invisible
 
 Les anciens lui donnaient le nom de Responsabilité.  
 
@@ -157,7 +157,7 @@ Car les plus beaux enchantements ne sont pas ceux qui nous éloignent du monde,
 mais ceux qui nous donnent envie d'y habiter ensemble.  
 
 
-## Épilogue — Là où l'aube nous attend
+## Épilogue - Là où l'aube nous attend
 
 Ils ignorent quand leur voyage prendra fin.  
 Peut-être n'a-t-il jamais eu de terme.  
