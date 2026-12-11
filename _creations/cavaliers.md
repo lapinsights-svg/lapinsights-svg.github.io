@@ -1,6 +1,6 @@
 ---
 categories: creations
-date: 2026-12-12
+date: 2026-12-11
 og_image: /statics/images/creations/cavaliers.webp
 resume: "Reconnaissance, résonance, trouble et liberté."
 tags:
