@@ -175,4 +175,4 @@ Il est aussi le courage de les conduire, ensemble, vers l'aube.
 
 ---
 
-Céleste R.
+© Céleste R. — CC BY‑NC‑ND
