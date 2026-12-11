@@ -22,7 +22,7 @@ title: "Les Quatre Cavaliers de l'Amour"
 
 # Les Quatre Cavaliers de l'Amour
 
-## Prologue — Le Livre de la nuit
+## Prologue * Le Livre de la nuit
 
 Il existe, dans les bibliothèques que le temps a oubliées,  
 un livre dont les pages ne s'ouvrent qu'à la tombée du jour.  
