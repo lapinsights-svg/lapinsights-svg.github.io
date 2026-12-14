@@ -1,5 +1,5 @@
 ---
-title: "Le dictionnaire des mots qui pensent à notre place"
+title: "Les mots qui pensent à notre place"
 date: 2026-12-14
 slug: "dictionnaire-mots-pensent-place"
 categories: idees
@@ -14,7 +14,7 @@ keywords:
   - liberté de pensée
 ---
 
-# Le dictionnaire des mots qui pensent à notre place
+# Les mots qui pensent à notre place
 
 Il y a des mots que l'on entend tellement souvent qu'on finit par ne même plus y prêter attention.
 Ils sont dans les journaux, à la télévision, dans les discours politiques, au détour d'une conversation.
