@@ -37,15 +37,17 @@ La résilience, par exemple.
 Elle évoque cette capacité à se relever après une épreuve,  
 à retrouver un peu de lumière lorsque la vie nous a malmenés.  
 
-Mais lorsqu'on demande aux citoyens de faire preuve de résilience face à la précarité,    
-à la hausse du coût de la vie ou à la dégradation des services publics, le mot prend une autre couleur.
+Mais lorsqu'on demande aux citoyens de faire preuve de résilience face à la précarité,   
+à la hausse du coût de la vie ou à la dégradation des services publics,  
+le mot devient alors un masque qui recouvre les responsabilités.  
 
 On parle de leur capacité à tenir, mais beaucoup moins de ce qui les oblige à tenir.  
 Il faudrait donc apprendre à supporter les difficultés plutôt que se demander pourquoi elles existent.  
 C'est tout de même une drôle de façon de poser les questions.
 
 Il y a aussi cette fameuse invitation à "accepter les sacrifices".  
-On l'entend régulièrement, toujours pour une bonne raison : une crise, une urgence, un avenir à préserver.  
+On l'entend régulièrement, toujours pour une bonne raison :  
+une crise, une urgence, un avenir à préserver.  
 Mais qui demande ces sacrifices ?  
 Et qui doit réellement les faire ?  
 Car les efforts ne se répartissent pas toujours de la même manière.  
@@ -71,7 +73,7 @@ Reste à savoir si quelqu'un a pensé à nous demander notre avis.
 D'autres termes sont moins doux, mais tout aussi intéressants.  
 
 La désinformation, par exemple.  
-Il est parfaitement légitime de les dénoncer les mensonges et les manipulations qui existent.  
+Il est parfaitement légitime de dénoncer les mensonges et les manipulations qui existent.  
 Mais le mot devient gênant lorsqu'il sert à écarter une question avant même d'avoir pris la peine d'y répondre.  
 
 Une fausse information doit être corrigée.  
@@ -87,7 +89,7 @@ Et voilà que l'on parle davantage de ceux qui la formulent que du problème qu'
 Et puis il y a le fameux mot "complotiste".  
 Ce mot, très pratique, permet parfois de ne pas répondre à une question en disqualifiant directement celui qui la pose.  
 On ne discute plus de ce qu'il avance, on le range dans une case.  
-Et la conversation s'arrête là, souvent avec condescendance ou dédain.
+Et la conversation s'arrête là, souvent avec une certaine condescendance.  
 
 Quant à l'acceptabilité, elle me laisse toujours un peu perplexe.  
 On cherche à mesurer l'acceptabilité d'une décision, d'un projet ou d'une réforme.  
