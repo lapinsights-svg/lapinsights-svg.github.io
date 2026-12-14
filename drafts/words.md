@@ -58,7 +58,8 @@ Mais vers quel monde, exactement ?
 Et qui a décidé du chemin ?  
 
 Derrière ce mot bien tranquille se cachent des choix politiques, économiques et parfois industriels.  
-Ils mériteraient qu'on en discute, plutôt que de nous présenter le mouvement comme une évidence à laquelle il faudrait simplement adhérer.  
+Ils mériteraient qu'on en discute, plutôt que de nous présenter le mouvement  
+comme une évidence à laquelle il faudrait simplement adhérer.  
 
 Dans la même famille, il y a "accompagner le changement".  
 Une jolie formule, là encore.  
