@@ -21,19 +21,21 @@ Ils sont dans les journaux, à la télévision, dans les discours politiques, au
 Ils reviennent sans cesse, jusqu'à faire partie du décor.  
 Et pourtant, si l'on s'arrête un instant sur eux, on s'aperçoit qu'ils ne sont pas toujours aussi innocents qu'ils en ont l'air.
 
-Prenez les conflits, par exemple.  
-Ils sont devenus des problématiques.  
+Prenez les conflits, par exemple. Ils sont devenus des problématiques.  
 Les renoncements sont des adaptations, les bouleversements des transitions.  
 On dirait que notre époque a pris soin de trouver des mots plus doux pour parler de réalités qui le sont beaucoup moins.
 
 Ce n'est pas forcément mentir.  
-C'est parfois plus habile que cela : choisir un mot qui arrange les choses, qui les rend moins dérangeantes, et qui finit par orienter notre façon de les regarder.  
+C'est parfois plus habile que cela :  
+choisir un mot qui arrange les choses, qui les rend moins dérangeantes,  
+et qui finit par orienter notre façon de les regarder.  
 
 ## Des mots qui arrangent le réel
 
 La résilience, par exemple.  
 À l'origine, c'est une belle idée.  
-Elle évoque cette capacité à se relever après une épreuve, à retrouver un peu de lumière lorsque la vie nous a malmenés.  
+Elle évoque cette capacité à se relever après une épreuve,  
+à retrouver un peu de lumière lorsque la vie nous a malmenés.  
 
 Mais lorsqu'on demande aux citoyens de faire preuve de résilience face à la précarité,    
 à la hausse du coût de la vie ou à la dégradation des services publics, le mot prend une autre couleur.
