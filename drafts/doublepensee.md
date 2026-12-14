@@ -12,7 +12,10 @@ keywords:
   - médias
   - Orwell
   - liberté de pensée
+og_image: /statics/images/idees/doublepensee.webp
 ---
+
+![Automatisation](/statics/images/idees/doublepensee.webp)
 
 # Les mots qui pensent à notre place
 
