@@ -27,10 +27,9 @@ Et pourtant, si l'on s'arrête un instant sur eux, on s'aperçoit qu'ils ne sont
 Prenez les conflits, par exemple. Ils sont devenus des problématiques.  
 Les renoncements sont devenus des adaptations, les bouleversements des transitions.  
 On dirait que notre époque a pris soin de trouver des mots plus doux pour parler de réalités qui le sont beaucoup moins.
-
-Ce n'est pas forcément mentir.  
-C'est parfois plus habile que cela :  
-choisir un mot qui arrange les choses, qui les rend moins dérangeantes,  
+ 
+C'est parfois plus habile que de simplement mentir :  
+c'est choisir un mot qui arrange les choses, qui les rend moins dérangeantes,  
 et qui finit par orienter notre façon de les regarder.  
 
 ## Des mots qui arrangent le réel
