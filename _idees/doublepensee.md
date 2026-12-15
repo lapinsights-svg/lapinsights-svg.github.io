@@ -1,6 +1,6 @@
 ---
 title: "Les mots qui pensent à notre place"
-date: 2026-12-14
+date: 2026-12-15
 slug: "dictionnaire-mots-pensent-place"
 categories: idees
 resume: "Comment certains mots finissent par orienter notre regard et refermer le débat."
@@ -25,7 +25,7 @@ Ils reviennent sans cesse, jusqu'à faire partie du décor.
 Et pourtant, si l'on s'arrête un instant sur eux, on s'aperçoit qu'ils ne sont pas toujours aussi innocents qu'ils en ont l'air.
 
 Prenez les conflits, par exemple. Ils sont devenus des problématiques.  
-Les renoncements sont des adaptations, les bouleversements des transitions.  
+Les renoncements sont devenus des adaptations, les bouleversements des transitions.  
 On dirait que notre époque a pris soin de trouver des mots plus doux pour parler de réalités qui le sont beaucoup moins.
 
 Ce n'est pas forcément mentir.  
