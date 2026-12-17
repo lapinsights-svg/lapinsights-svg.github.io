@@ -34,7 +34,8 @@ Elle ne vise pas toute personne exprimant une opinion favorable à un État, mai
 La nuance est fondamentale. Entre défendre une position politique, reprendre des arguments correspondant aux intérêts d'un gouvernement et agir effectivement pour son compte, il existe une différence considérable.
 
 On peut trouver les interventions de Xenia Fedorova partisanes ou contestables.  
-On peut même considérer qu'elles participent à la diffusion de récits favorables au Kremlin. Mais cela ne démontre pas l'existence d'un mandat étranger.  
+On peut même considérer qu'elles participent à la diffusion de récits favorables au Kremlin.  
+Mais cela ne démontre pas l'existence d'un mandat étranger.  
 
 Son avocat affirme qu'elle a toujours exercé son métier de journaliste indépendamment.  
 
@@ -49,7 +50,9 @@ Certaines opinions semblent désormais suspectes en raison de leur proximité av
 
 Si quelqu'un défend Moscou, critique la politique occidentale ou conteste les sanctions européennes, devient-il pour autant un relais d'influence étrangère ?
 
-Un journaliste favorable à Washington agit-il pour les États-Unis ? Celui qui reprend les arguments de Pékin travaille-t-il pour le gouvernement chinois ?
+Un journaliste favorable à Washington agit-il pour les États-Unis ?  
+
+Celui qui reprend les arguments de Pékin travaille-t-il pour le gouvernement chinois ?
 
 Une démocratie ne peut pas transformer une proximité idéologique en preuve de subordination.
 
@@ -80,15 +83,13 @@ De nouveaux éléments peuvent justifier une réévaluation.
 
 Mais l'État ne peut se présenter comme un simple spectateur des situations qu'il a lui-même contribué à construire.
 
-Un titre de séjour ne confère évidemment aucune immunité pour l'avenir.   
+Bien sûr, un titre de séjour ne confère évidemment aucune immunité pour l'avenir.   
 
 Mais l'administration doit aussi répondre de ses propres décisions, de leurs motifs et de leurs conséquences.
 
 ## La démocratie ne se protège pas en fragilisant ses principes
 
-Les ingérences étrangères existent.  
-
-La propagande d'État et les opérations de manipulation de l'opinion aussi.
+Oui, les ingérences étrangères existent, comme la propagande d'État et les opérations de manipulation de l'opinion.
 
 Mais une démocratie qui veut se protéger doit se montrer plus rigoureuse que ceux dont elle dénonce les pratiques.
 
