@@ -11,7 +11,10 @@ tags:
   - état de droit
   - liberté d'expression
   - France
+og_image: /statics/images/idees/Fedorova.webp
 ---
+
+![Fedorova](/statics/images/idees/Fedorova.webp)
 
 # Quand le journalisme devient suspect
 
