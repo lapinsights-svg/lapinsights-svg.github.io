@@ -1,6 +1,6 @@
 ---
 title: "Quand le journalisme devient suspect"
-date: 2026-12-17
+date: 2026-12-18
 categories:
   - idees
 resume: "Confondre journalisme, opinion politique et activité d'influence ?"
