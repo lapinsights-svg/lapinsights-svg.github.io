@@ -28,7 +28,7 @@ og_image: /statics/images/vibrations/enfuispas.webp
 # Ne t’enfuis pas : la prière de retenir ce qui peut partir
 
 Si des chansons racontent une histoire, d’autres installent un état intérieur, une tension que l’on reconnaît sans nécessairement pouvoir la nommer.  
-« Ne t’enfuis pas », de Kate Bush, appartient à cette seconde catégorie.
+"Ne t’enfuis pas", de Kate Bush, appartient à cette seconde catégorie.
 
 Derrière son apparente douceur, presque enfantine par moments, se dessine une inquiétude profonde :  
 celle de voir partir quelqu’un que l’on aime, quelqu’un qui semble appartenir à un autre monde et dont rien ne garantit qu’il restera.
