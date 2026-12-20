@@ -94,7 +94,8 @@ Elle sait qu’il peut partir. Et c’est précisément ce qu’elle ne supporte
 La dernière partie du morceau change de registre.
 
 La répétition de "Je t’en prie" finit par dépasser le simple dialogue amoureux.  
-Les mots perdent progressivement leur fonction d’explication. Ils deviennent une invocation, presque une prière.  
+Les mots perdent progressivement leur fonction d’explication.  
+Ils deviennent une invocation, presque une prière.  
 
 Il ne s’agit plus de convaincre par des arguments, ni même de négocier.  
 Il ne reste que la demande, répétée jusqu’à l’épuisement.
