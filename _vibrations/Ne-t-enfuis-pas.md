@@ -68,7 +68,7 @@ Elle rejoint quelqu’un qui l’attend, puis tombe dans ses ailes blanches.
 Tout se brouille ensuite : elle vole, elle coule, elle devient presque une plume.
 
 Cette succession d’images ne décrit pas un mouvement physique cohérent.  
-Elle traduit plutôt une perte de repères.  
+A mon sens, elle traduit plutôt une perte de repères.  
 L’amour devient une expérience d’apesanteur, une manière de quitter momentanément le monde ordinaire.  
 On ne sait plus très bien si l’on s’élève ou si l’on sombre.
 
