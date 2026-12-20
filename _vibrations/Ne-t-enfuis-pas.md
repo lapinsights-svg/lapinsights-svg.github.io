@@ -38,7 +38,8 @@ Ce n’est pas simplement une chanson d’amour. C’est une supplication.
 ## Une chanson née d’un détour
 
 Le morceau appartient à la période de *The Dreaming*. Il paraît d’abord en face B de "There Goes a Tenner" au Royaume-Uni, en 1982,  
-puis accompagne "Suspended in Gaffa" sur certaines éditions européennes. En 1983, il est publié en single en France et au Canada.  
+puis accompagne "Suspended in Gaffa" sur certaines éditions européennes.  
+En 1983, il est publié en single en France et au Canada.  
 
 Son histoire est singulière. Dans le bulletin du Kate Bush Club de l’été 1983,  
 Kate explique qu’elle souhaitait depuis longtemps chanter dans une langue étrangère.   
