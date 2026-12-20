@@ -113,8 +113,7 @@ Elle laisse subsister la vulnérabilité de celle qui demande à l’autre de re
 
 C’est à partir de cette lecture que j’ai imaginé la vidéo.
 
-Je ne voulais pas illustrer les paroles littéralement, comme une succession d’images correspondant à chaque phrase.  
-Je cherchais plutôt à traduire les états intérieurs qui traversent la chanson :  
+J'ai cherché à traduire les états intérieurs qui traversent la chanson :  
 la nuit, la rencontre, la chute, l’apesanteur, la présence céleste, puis la prière.
 
 L’univers visuel s’est construit autour d’un rêve nocturne, dans une palette de bleus profonds, d’argent et de blanc.  
