@@ -27,8 +27,9 @@ og_image: /statics/images/vibrations/enfuispas.webp
 
 # Ne t’enfuis pas : la prière de retenir ce qui peut partir
 
-Si des chansons racontent une histoire, d’autres installent un état intérieur, une tension que l’on reconnaît sans nécessairement pouvoir la nommer.  
-"Ne t’enfuis pas", de Kate Bush, appartient à cette seconde catégorie.
+Si des chansons racontent une histoire, d’autres installent un état intérieur,  
+une tension que l’on reconnaît sans nécessairement pouvoir la nommer.  
+Et c'est le cas pour "Ne t’enfuis pas", de Kate Bush.
 
 Derrière son apparente douceur, presque enfantine par moments, se dessine une inquiétude profonde :  
 celle de voir partir quelqu’un que l’on aime, quelqu’un qui semble appartenir à un autre monde et dont rien ne garantit qu’il restera.
@@ -37,7 +38,8 @@ Ce n’est pas simplement une chanson d’amour. C’est une supplication.
 
 ## Une chanson née d’un détour
 
-Le morceau appartient à la période de *The Dreaming*. Il paraît d’abord en face B de "There Goes a Tenner" au Royaume-Uni, en 1982,  
+Le morceau appartient à la période de *The Dreaming*.  
+Il paraît d’abord en face B de "There Goes a Tenner" au Royaume-Uni, en 1982,  
 puis accompagne "Suspended in Gaffa" sur certaines éditions européennes.  
 En 1983, il est publié en single en France et au Canada.  
 
