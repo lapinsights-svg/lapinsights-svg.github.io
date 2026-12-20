@@ -11,6 +11,7 @@ tags:
   - amour
   - liberté
   - peur de perdre
+  - og_image: /statics/images/vibrations/enfuispas.webp
 ---
 
 <video controls autoplay muted loop playsinline 
