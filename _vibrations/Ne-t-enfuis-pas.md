@@ -87,7 +87,7 @@ Il y a dans cette phrase une tentation de retenir l’autre, de faire obstacle �
 Le regard divin introduit une limite.  
 Il peut représenter la conscience, l’interdit ou cette force qui empêche le désir de devenir une volonté de possession.  
 La narratrice sait qu’elle ne peut pas disposer de l’autre à sa guise.  
-Mais cette conscience ne fait pas disparaître la peur.
+Et cette conscience ne fait pas disparaître la peur.
 
 Elle sait qu’il peut partir. Et c’est précisément ce qu’elle ne supporte pas.
 
