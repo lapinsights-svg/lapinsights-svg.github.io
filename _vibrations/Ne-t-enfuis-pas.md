@@ -50,7 +50,7 @@ invente même des sonorités pseudo-françaises pour compléter les phrases qui 
 Patrick Jeaneau et Vivienne Chandler contribuent ensuite à élaborer les paroles définitives.
 
 Ce détour linguistique compte. La chanson naît d’une expérimentation, d’un déplacement hors des habitudes de l’artiste.  
-Le français n’est pas seulement un habillage : il participe à sa musicalité et à son étrangeté.  
+Le français n’est pas seulement un habillage, il participe à sa musicalité et à son étrangeté.  
 
 Il faut toutefois distinguer cette genèse de l’interprétation du texte.  
 Kate Bush ne livre pas, dans cette explication, une clé unique pour donner le sens de la chanson.  
