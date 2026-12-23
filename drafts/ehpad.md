@@ -9,7 +9,11 @@ tags:
   - dépendance
   - accompagnement
   - humanité
+
+og_image: /statics/images/idees/ehpad.webp
 ---
+
+![Fedorova](/statics/images/idees/ehpad.webp)
 
 # Vieillir ne devrait pas signifier cesser de vivre
 
