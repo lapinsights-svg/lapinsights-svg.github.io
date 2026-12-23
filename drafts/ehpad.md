@@ -56,7 +56,7 @@ Nous avons collectivement accepté un modèle qui répond avant tout à des imp�
 
 Je pense qu'il est urgent d'imaginer d'autres formes d'accompagnement :  
 des lieux à taille humaine, moins institutionnels, plus ouverts sur l'extérieur, où l'on respecte les choix et les rythmes de chacun.  
-Des lieux de vie plutôt que des lieux d'attente.
+Des lieux de vie plutôt que des salles d'attente vers la mort.
 
 Je trouve profondément troublant que tant de personnes redoutent aujourd'hui de finir leurs jours dans un établissement de ce type.  
 Cette peur devrait nous interroger collectivement.
