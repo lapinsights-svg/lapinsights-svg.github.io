@@ -35,7 +35,7 @@ Mais combien de choses échappent au regard des familles, même lorsqu'elles son
 Ces réalités existent et doivent être nommées, sans complaisance.
 
 Cela étant, même lorsque chacun fait de son mieux, le résultat reste trop souvent inacceptable.  
-Car le problème dépasse les individus : il tient aussi au fonctionnement même de ces établissements,  
+Car le problème dépasse les individus; il tient aussi au fonctionnement même de ces établissements,  
 à leur organisation, à leurs contraintes et à un modèle qui privilégie trop souvent la gestion de la dépendance au détriment de la personne.
 
 La personne âgée n'est finalement jamais véritablement au cœur du projet.  
@@ -55,10 +55,12 @@ Comme si ne plus pouvoir se déplacer seul, se nourrir ou prendre soin de soi fa
 le droit de décider, de choisir et d'être considéré comme un adulte à part entière.
 
 Pourtant, la dépendance n'efface ni la sensibilité, ni les émotions, ni le besoin de tendresse, de présence et de relations humaines.  
-Une personne âgée ne devient pas un dossier médical, un planning de soins ou un corps à entretenir.  
-Elle reste une personne avec son histoire, sa personnalité et sa dignité.
+Une personne âgée devient trop souvent un dossier médical, un planning de soins ou un corps à entretenir.  
+Alors qu'en réalité, elle reste une personne avec son histoire, sa personnalité et sa dignité.
 
-Nous avons collectivement accepté un modèle qui répond avant tout à des impératifs sanitaires, sécuritaires et organisationnels, mais qui peine à préserver ce qui fait l'essence même de l'existence : la liberté, les liens, l'intimité et le sentiment d'être encore pleinement vivant.
+Nous avons collectivement accepté un modèle qui répond avant tout à des impératifs sanitaires, sécuritaires et organisationnels,  
+mais qui peine à préserver ce qui fait l'essence même de l'existence :  
+la liberté, les liens, l'intimité et le sentiment d'être encore pleinement vivant.
 
 Je pense qu'il est urgent d'imaginer d'autres formes d'accompagnement :  
 des lieux à taille humaine, moins institutionnels, plus ouverts sur l'extérieur, où l'on respecte les choix et les rythmes de chacun.  
