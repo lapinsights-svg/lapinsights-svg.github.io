@@ -38,17 +38,13 @@ Car le problème dépasse les individus; il tient aussi au fonctionnement même 
 à leur organisation, à leurs contraintes et à un modèle qui privilégie trop souvent la gestion de la dépendance au détriment de la personne.
 
 La personne âgée n'est finalement jamais véritablement au cœur du projet.  
-Elle est progressivement reléguée à sa périphérie, tandis que le fonctionnement de l'établissement devient, dans les faits, le véritable centre des préoccupations.  
-Ce sont les impératifs organisationnels, les horaires, les protocoles, les contraintes de personnel et la gestion collective qui dictent le quotidien.  
-La personne doit s'y adapter, plutôt que l'organisation ne s'adapte à elle.  
-On finit ainsi par demander aux résidents de se conformer aux besoins de l'institution,  
-alors que celle-ci devrait précisément être conçue autour de leurs besoins, de leur rythme et de leur dignité.
+Elle est progressivement reléguée au second plan, tandis que le fonctionnement de l'établissement devient, dans les faits, la véritable priorité.  
+Les impératifs organisationnels, les protocoles, les contraintes de personnel et la gestion collective dictent le quotidien.  
+La personne doit s'y adapter, alors que l'institution devrait précisément être pensée autour de ses besoins, de ses choix, de son rythme et de sa dignité.
 
-Progressivement, la personne s'efface derrière le résident.  
-Son quotidien est rythmé par les horaires des repas, des toilettes, des soins et les contraintes de l'organisation collective.  
-Les habitudes personnelles, les envies, l'intimité et les rythmes individuels deviennent secondaires.  
-On organise la survie, on assure les soins, on veille à la sécurité.  
-Mais où est passée la vie ?
+Peu à peu, l'individu s'efface derrière le statut de résident.  
+Les horaires des repas, des toilettes et des soins prennent le pas sur les habitudes personnelles, les envies et l'intimité.  
+Tout est organisé pour assurer la prise en charge, les soins et la sécurité. Mais où est passée la vie ?
 
 J'ai vu combien la dépendance pouvait entraîner une perte de liberté et de maîtrise de son existence.  
 Comme si ne plus pouvoir se déplacer seul, se nourrir ou prendre soin de soi faisait perdre, en même temps,  
