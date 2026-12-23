@@ -13,7 +13,7 @@ tags:
 og_image: /statics/images/idees/ehpad.webp
 ---
 
-![Fedorova](/statics/images/idees/ehpad.webp)
+![ehpad](/statics/images/idees/ehpad.webp)
 
 # Vieillir ne devrait pas signifier cesser de vivre
 
@@ -23,7 +23,7 @@ les engagements et les promesses des directions d'établissement, et ce que devr
 
 Je ne veux pas faire le procès de tous les personnels.  
 Certains font preuve d'un véritable dévouement et tentent sincèrement de bien faire, dans des conditions de travail souvent difficiles, avec des moyens et un temps insuffisants.  
-Mais il serait tout aussi injuste de passer sous silence les nombreux manquements, les négligences et certains comportements déshumanisants auxquels les résidents peuvent être confrontés.
+Mais il serait injuste de passer sous silence les nombreux manquements, les négligences et certains comportements déshumanisants auxquels les résidents peuvent être confrontés.
 
 Ma mère y a elle-même été confrontée.  
 Pourtant, j'ai été constamment présente à ses côtés pendant ces quatre années.  
@@ -37,6 +37,12 @@ Ces réalités existent et doivent être nommées, sans complaisance.
 Cela étant, même lorsque chacun fait de son mieux, le résultat reste trop souvent inacceptable.  
 Car le problème dépasse les individus : il tient aussi au fonctionnement même de ces établissements,  
 à leur organisation, à leurs contraintes et à un modèle qui privilégie trop souvent la gestion de la dépendance au détriment de la personne.
+
+La personne âgée n'est finalement jamais véritablement au cœur du projet.  
+Elle est progressivement reléguée à sa périphérie, tandis que le fonctionnement de l'établissement devient, dans les faits, le véritable centre des préoccupations.  
+Ce sont les impératifs organisationnels, les horaires, les protocoles, les contraintes de personnel et la gestion collective qui dictent le quotidien.  
+La personne doit s'y adapter, plutôt que l'organisation ne s'adapte à elle.  
+On finit ainsi par demander aux résidents de se conformer aux besoins de l'institution, alors que celle-ci devrait précisément être conçue autour de leurs besoins, de leur rythme et de leur dignité.
 
 Progressivement, la personne s'efface derrière le résident.  
 Son quotidien est rythmé par les horaires des repas, des toilettes, des soins et les contraintes de l'organisation collective.  
