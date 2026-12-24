@@ -30,7 +30,7 @@ Ma mère y a elle-même été confrontée.
 Pourtant, j'ai été constamment présente à ses côtés pendant ces quatre années.  
 Mais on ne peut pas être partout, tout voir, tout surveiller, ni tout empêcher.  
 J'ai été témoin de choses, d'attitudes et de situations que j'ai considérées comme relevant de la négligence, y compris à l'égard de ma propre mère.   
-Je les ai signalées et dénoncées. J'ai été présente et j'ai pu en corriger beaucoup, concernant ma mère.  
+Je les ai signalées et dénoncées. J'ai été présente et j'ai pu en corriger certains.  
 Mais combien de choses échappent au regard des familles, même lorsqu'elles sont très présentes ?  
 Ces réalités existent et doivent être nommées, sans complaisance.
 
