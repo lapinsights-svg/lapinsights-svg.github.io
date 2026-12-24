@@ -18,7 +18,7 @@ og_image: /statics/images/idees/ehpad.webp
 
 # Vieillir ne devrait pas signifier cesser de vivre
 
-Ma mère a passé les quatre dernières années de sa vie en EHPAD.  
+Ma mère a passé les quatre dernières années de sa vie en MRS.  
 Quatre années durant lesquelles j'ai pu mesurer le décalage entre ce que l'on présente comme une prise en charge adaptée des personnes âgées,  
 les engagements et les promesses des directions d'établissement, et ce que devrait réellement être un accompagnement digne et humain jusqu'à la fin de la vie.
 
