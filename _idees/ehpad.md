@@ -1,6 +1,7 @@
 ---
 title: "Vieillir ne devrait pas signifier cesser de vivre"
 categories: idees
+date: 2026-12-24
 description: "Témoignage sur les quatre années passées par ma mère en EHPAD"
 tags:
   - vieillesse
