@@ -35,8 +35,7 @@ Mais combien de choses échappent au regard des familles, même lorsqu'elles son
 Ces réalités existent et doivent être nommées, sans complaisance.
 
 Cela étant, même lorsque chacun fait de son mieux, le résultat reste trop souvent inacceptable.  
-Car le problème dépasse les individus; il tient aussi au fonctionnement même de ces établissements,  
-à leur organisation, à leurs contraintes et à un modèle qui privilégie trop souvent la gestion de la dépendance au détriment de la personne.
+Car le problème dépasse les individus; il tient aussi au fonctionnement même de ces établissements, à leur organisation, à leurs contraintes et à un modèle qui privilégie trop souvent la gestion de la dépendance au détriment de la personne.
 
 La personne âgée n'est finalement jamais véritablement au cœur du projet.  
 Elle est progressivement reléguée au second plan, tandis que le fonctionnement de l'établissement devient, dans les faits, la véritable priorité.  
