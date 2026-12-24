@@ -47,15 +47,13 @@ Les horaires des repas, des toilettes et des soins prennent le pas sur les habit
 Tout est organisé pour assurer la prise en charge, les soins et la sécurité. Mais où est passée la vie ?
 
 J'ai vu combien la dépendance pouvait entraîner une perte de liberté et de maîtrise de son existence.  
-Comme si ne plus pouvoir se déplacer seul, se nourrir ou prendre soin de soi faisait perdre, en même temps,  
-le droit de décider, de choisir et d'être considéré comme un adulte à part entière.
+Comme si ne plus pouvoir se déplacer seul, se nourrir ou prendre soin de soi faisait perdre, en même temps, le droit de décider, de choisir et d'être considéré comme un adulte à part entière.
 
 Pourtant, la dépendance n'efface ni la sensibilité, ni les émotions, ni le besoin de tendresse, de présence et de relations humaines.  
 Une personne âgée devient trop souvent un dossier médical, un planning de soins ou un corps à entretenir.  
 Alors qu'en réalité, elle reste une personne avec son histoire, sa personnalité et sa dignité.
 
-Nous avons collectivement accepté un modèle qui répond avant tout à des impératifs sanitaires, sécuritaires et organisationnels,  
-mais qui peine à préserver ce qui fait l'essence même de l'existence :  
+Nous avons collectivement accepté un modèle qui répond avant tout à des impératifs sanitaires, sécuritaires et organisationnels, mais qui peine à préserver ce qui fait l'essence même de l'existence :  
 la liberté, les liens, l'intimité et le sentiment d'être encore pleinement vivant.
 
 Je pense qu'il est urgent d'imaginer d'autres formes d'accompagnement :  
