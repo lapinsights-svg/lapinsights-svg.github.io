@@ -53,7 +53,7 @@ Mais où est passée la vie ?
 
 Où sont les envies, les petits plaisirs, la spontanéité, la liberté de choisir ?  
 
-*On a construit des institutions pour prendre soin des personnes âgées, mais on a fini par demander à ces personnes de s’effacer pour que les institutions puissent fonctionner.*. 
+**On a construit des institutions pour prendre soin des personnes âgées, mais on a fini par demander à ces personnes de s’effacer pour que les institutions puissent fonctionner.**
 
 J'ai vu combien la dépendance pouvait entraîner une perte de liberté et de maîtrise de son existence.  
 Comme si ne plus pouvoir se déplacer seul, se nourrir ou prendre soin de soi faisait perdre, en même temps, le droit de décider, de choisir et d'être considéré comme un adulte à part entière.
