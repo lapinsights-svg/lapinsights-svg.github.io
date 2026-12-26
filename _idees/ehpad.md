@@ -45,6 +45,9 @@ Peu à peu, l'individu s'efface derrière le statut de résident.
 Les horaires des repas, des toilettes et des soins prennent le pas sur les habitudes personnelles, les envies et l'intimité.  
 Tout est organisé pour assurer la prise en charge, les soins et la sécurité. Mais où est passée la vie ?
 
+*On a construit des institutions pour prendre soin des personnes âgées,  
+mais on a fini par demander à ces personnes de s'effacer pour que les institutions puissent fonctionner.*
+
 J'ai vu combien la dépendance pouvait entraîner une perte de liberté et de maîtrise de son existence.  
 Comme si ne plus pouvoir se déplacer seul, se nourrir ou prendre soin de soi faisait perdre, en même temps, le droit de décider, de choisir et d'être considéré comme un adulte à part entière.
 
