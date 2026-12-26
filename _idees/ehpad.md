@@ -36,17 +36,24 @@ Ces réalités existent et doivent être nommées, sans complaisance.
 Cela étant, même lorsque chacun fait de son mieux, le résultat reste trop souvent inacceptable.  
 Car le problème dépasse les individus; il tient aussi au fonctionnement même de ces établissements, à leur organisation, à leurs contraintes et à un modèle qui privilégie trop souvent la gestion de la dépendance au détriment de la personne.
 
-La personne âgée n'est finalement jamais véritablement au cœur du projet.  
-Elle est progressivement reléguée au second plan, tandis que le fonctionnement de l'établissement devient, dans les faits, la véritable priorité.  
+La personne âgée n’est finalement plus véritablement au cœur du projet.  
+
+Elle est progressivement reléguée au second plan, tandis que le fonctionnement de l’établissement devient, dans les faits, la véritable priorité.
+
 Les impératifs organisationnels, les protocoles, les contraintes de personnel et la gestion collective dictent le quotidien.  
-La personne doit s'y adapter, alors que l'institution devrait précisément être pensée autour de ses besoins, de ses choix, de son rythme et de sa dignité.
+La personne doit s’y adapter, alors que l’institution devrait précisément être pensée autour de ses besoins, de ses choix, de son rythme et de sa dignité.   
 
-Peu à peu, l'individu s'efface derrière le statut de résident.  
-Les horaires des repas, des toilettes et des soins prennent le pas sur les habitudes personnelles, les envies et l'intimité.  
-Tout est organisé pour assurer la prise en charge, les soins et la sécurité. Mais où est passée la vie ?
+Peu à peu, l’individu s’efface derrière le statut de résident.  
 
-**On a construit des institutions pour prendre soin des personnes âgées,  
-mais on a fini par demander à ces personnes de s'effacer pour que les institutions puissent fonctionner.**
+Les horaires des repas, des toilettes et des soins prennent le pas sur les habitudes personnelles, les envies et l’intimité.  
+
+Tout est organisé pour assurer la prise en charge, les soins et la sécurité.   
+
+Mais où est passée la vie ?  
+
+Où sont les envies, les petits plaisirs, la spontanéité, la liberté de choisir ?  
+
+*On a construit des institutions pour prendre soin des personnes âgées, mais on a fini par demander à ces personnes de s’effacer pour que les institutions puissent fonctionner.*. 
 
 J'ai vu combien la dépendance pouvait entraîner une perte de liberté et de maîtrise de son existence.  
 Comme si ne plus pouvoir se déplacer seul, se nourrir ou prendre soin de soi faisait perdre, en même temps, le droit de décider, de choisir et d'être considéré comme un adulte à part entière.
