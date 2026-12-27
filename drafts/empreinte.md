@@ -3,9 +3,9 @@ title: "Empreinte"
 date: 2026-12-27
 categories: "creations"
 layout: article
+og_image: /statics/images/creations/empreinte2.webp
 ---
 
-![lumiere](/statics/images/creations/empreinte.webp)
 
 Il y a quelque chose d'étrange dans l'amour de deux êtres.  
 Chacun garde son royaume intérieur, ses nuits, ses pensées secrètes, ses chemins solitaires.  
