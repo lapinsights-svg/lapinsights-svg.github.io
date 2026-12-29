@@ -107,7 +107,7 @@ Alors elle reprit sa marche.
 
 Les siècles glissaient sur les collines désolées,  
 les pierres s'enfonçaient sous la mousse épaisse ;  
-les hommes rebaptisaient les rivières,  
+les hommes rebaptisaient les fleuves,  
 brûlaient leurs dieux et en dressaient de nouveaux.
 
 Elle connaissait le chemin.
