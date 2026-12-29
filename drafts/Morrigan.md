@@ -2,8 +2,8 @@
 categories: creations
 date: 2026-12-29
 layout: article
-resume: Un chant de la Morrigan, entre les champs de bataille, la mémoire des morts et la permanence du corbeau.
-title: La Morrigan — Le chant du corbeau
+resume: "Entre les champs de bataille et la mémoire des morts"
+title: "La Morrigan - Le chant du corbeau"
 ---
 
 # La Morrigan
@@ -114,4 +114,4 @@ ressemblait au cri rauque d'un corbeau.
 
 ---
 
-© Céleste R. — CC BY-NC-ND
+© Céleste R. 
