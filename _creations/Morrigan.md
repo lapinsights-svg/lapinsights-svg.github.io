@@ -74,7 +74,7 @@ La déesse leva les yeux.
 
 Il y avait dans ce regard  
 la patience des montagnes,  
-la froideur des sources sous la glace,  
+Le gel immobile des eaux enfouies,  
 et cette force obscure  
 que les siècles n'avaient pu réduire.
 
