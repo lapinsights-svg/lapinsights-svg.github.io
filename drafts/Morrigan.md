@@ -7,6 +7,15 @@ title: "La Morrigan - Le chant du corbeau"
 og_image: /statics/images/creations/Morrigan.webp
 ---
 
+<video controls autoplay muted loop playsinline
+       style="width:100%; max-width:480px; border-radius:12px; display:block; margin:auto;">
+  <source src="https://pub-914b23d6d66941e0912cc9a09679bec4.r2.dev/Morrigan.mp4" type="video/mp4">
+  Votre navigateur ne peut pas lire cette vidéo.
+</video>
+
+<br><br>
+
+
 # La Morrigan
 
 *Le chant du corbeau*
