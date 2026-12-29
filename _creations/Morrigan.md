@@ -67,7 +67,7 @@ le souffle qui s'étrangle au bord du dernier cri.
 
 Au-dessus d'elle, le corbeau prit son essor.  
 Ses ailes frappèrent l'air humide.  
-Il décrivit un cercle autour du vieux chêne,  
+Il décrivit un cercle autour d'un vieux chêne,  
 puis se posa sur une branche morte.
 
 La déesse leva les yeux.
