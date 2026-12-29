@@ -86,10 +86,10 @@ et le nom d'un homme retenu entre les lèvres.
 
 Seule leur mémoire hantait les pierres des tertres.
 
-Au bord de la rivière, elle s'arrêta.
-Des roseaux frottaient leurs tiges
-contre la berge détrempée.
-Une grenouille plongea sous la surface.
+Au bord de la rivière, elle s'arrêta.  
+Des roseaux frottaient leurs tiges  
+contre la berge détrempée.  
+Une grenouille plongea sous la surface.  
 
 Elle se pencha sur l'eau noire.  
 Son reflet trembla sous le vent.  
