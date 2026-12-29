@@ -4,6 +4,7 @@ date: 2026-12-29
 layout: article
 resume: "Entre les champs de bataille et la mémoire des morts"
 title: "La Morrigan - Le chant du corbeau"
+og_image: /statics/images/creations/Morrigan.webp
 ---
 
 # La Morrigan
