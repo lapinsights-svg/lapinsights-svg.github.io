@@ -1,0 +1,117 @@
+---
+categories: creations
+date: 2026-12-29
+layout: article
+resume: Un chant de la Morrigan, entre les champs de bataille, la mémoire des morts et la permanence du corbeau.
+title: La Morrigan — Le chant du corbeau
+---
+
+# La Morrigan
+
+*Le chant du corbeau*
+
+Une brume fauve traînait dans les courbes de la lande.  
+Le soir descendait, chargé de la fumée des feux étouffés.
+
+La boue, remuée par les chevaux aux flancs ouverts,  
+collait aux herbes couchées sous leurs sabots.  
+Dans les dernières lueurs du jour,  
+les flaques prenaient des reflets de cuivre,  
+tandis qu'au loin le ciel se chargeait de cendre.
+
+C'est là qu'elle parut.
+
+Une femme aux cheveux de tourbe,  
+avec dans les plis de sa robe  
+des épines, de la bruyère et des graines.  
+Elle avançait parmi les pierres levées  
+comme si chacune lui devait passage.
+
+Un corbeau la suivait.
+
+Il sautillait dans son sillage,  
+fouillait les herbes de son bec puissant,  
+tirait d'une charogne un lambeau de peau  
+qu'il emportait plus loin,  
+sous le regard tranquille de la déesse.
+
+Il avait vu les rois tomber.
+
+Leurs noms dormaient sous les lichens,  
+leurs chevaux avaient rendu leurs os aux ronces,  
+et les épées, rouillées jusqu'à la garde,  
+avaient perdu leur éclat dans la torpeur des marais.
+
+Elle se souvenait des cris.
+
+Ils remontaient parfois des vallées  
+avec le vent du nord,  
+mêlés aux appels des bêtes  
+et au claquement des branches dans les forêts.
+
+Les hommes avaient appelé cela la guerre.  
+Elle en connaissait la saveur :  
+le cuivre sur la langue,  
+la boue dans les plaies,  
+le souffle qui s'étrangle au bord du dernier cri.
+
+Au-dessus d'elle, le corbeau prit son essor.  
+Ses ailes frappèrent l'air humide.  
+Il décrivit un cercle autour du vieux chêne,  
+puis se posa sur une branche morte.
+
+La déesse leva les yeux.
+
+Il y avait dans ce regard  
+la patience des montagnes,  
+la froideur des sources sous la glace,  
+et cette force obscure  
+que les siècles n'avaient pu réduire.
+
+Elle se rappelait les femmes  
+qui avaient attendu près des portes,  
+les mains encore blanchies par la farine,  
+le feu mourant dans l'âtre,  
+et le nom d'un homme retenu entre les lèvres.
+
+Seule leur mémoire hantait les pierres des tertres.
+
+Au bord du lac, elle s'arrêta.  
+Des roseaux frottaient leurs tiges  
+contre la berge détrempée.  
+Une grenouille plongea sous la surface.
+
+Elle se pencha sur l'eau noire.  
+Son reflet trembla sous le vent.  
+Derrière ses traits immobiles passèrent  
+des visages de femmes oubliées,  
+des générations englouties par la terre.  
+Elle seule demeurait.
+
+Puis l'eau retrouva son obscurité.
+
+Le corbeau poussa un cri rauque.  
+Dans les arbres, d'autres voix lui répondirent.
+
+Alors elle reprit sa marche.
+
+Les siècles glissaient sur les collines désolées,  
+les pierres s'enfonçaient sous la mousse épaisse ;  
+les hommes rebaptisaient les rivières,  
+brûlaient leurs dieux et en dressaient de nouveaux.
+
+Elle connaissait le chemin.
+
+Au matin, un berger trouva sur la rive  
+une plume collée à la vase.  
+Il la ramassa, la frotta contre sa manche,  
+puis la glissa dans sa poche.
+
+Cette nuit-là, le berger perdit sa voix.
+
+Chaque mot qui sortait de sa bouche  
+ressemblait au cri rauque d'un corbeau.
+
+---
+
+© Céleste R. — CC BY-NC-ND
