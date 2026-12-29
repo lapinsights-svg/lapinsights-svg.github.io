@@ -72,7 +72,7 @@ puis se posa sur une branche morte.
 
 La déesse leva les yeux.
 
-Il y avait dans ce regard  
+Il y avait dans son regard  
 la patience des montagnes,  
 Le gel immobile des eaux enfouies,  
 et cette force obscure  
