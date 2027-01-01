@@ -2,7 +2,7 @@
 categories: creations
 date: 2027-01-01
 layout: article
-resume: "Un portrait sensible, entre perception du monde, vie intérieure et création."
+resume: "Entre perception du monde, vie intérieure et création."
 title: "Celle qui voit avec tout son être"
 ---
 
