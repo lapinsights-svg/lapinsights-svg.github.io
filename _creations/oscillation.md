@@ -7,16 +7,13 @@ title: "Celle qui voit avec tout son être"
 og_image: /statics/images/creations/oscillation.webp
 ---
 
-
 <video controls autoplay muted loop playsinline
-       style="width:100%; max-width:480px; border-radius:12px; display:block; margin:auto;">
+       style="width:100%; max-width:540px; height:auto; border-radius:12px; display:block; margin:auto;">
   <source src="https://pub-914b23d6d66941e0912cc9a09679bec4.r2.dev/oscillations.mp4" type="video/mp4">
-  Votre navigateur ne peut pas lire cette vidéo.
+  Votre navigateur ne peut pas lire la vidéo.
 </video>
 
 <br><br>
-
-
 
 # Celle qui voit avec tout son être
 
