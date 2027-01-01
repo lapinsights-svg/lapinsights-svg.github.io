@@ -6,6 +6,24 @@ resume: "Entre perception du monde, vie intérieure et création."
 title: "Celle qui voit avec tout son être"
 ---
 
+
+<div class="article-video">
+  <video
+    autoplay
+    loop
+    muted
+    playsinline
+    preload="auto"
+  >
+    <source
+      src="https://pub-914b23d6d66941e0912cc9a09679bec4.r2.dev/oscillations.mp4"
+      type="video/mp4"
+    >
+    Votre navigateur ne prend pas en charge la vidéo.
+  </video>
+</div>
+
+
 # Celle qui voit avec tout son être
 
 Le monde la touche avant même qu'elle ait eu le temps de le regarder.  
