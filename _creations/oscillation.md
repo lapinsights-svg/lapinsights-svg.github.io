@@ -71,7 +71,7 @@ Ne demeure que cette sensation : quelque part, une eau s'est troublée.
 
 Alors vient le besoin de se retirer.
 
-Les chemins bordés d'arbres, la lumière entre les branches, les rives où le fleuve poursuit son mouvement lui offrent un refuge.
+Les chemins bordés d'arbres, la lumière entre les branches, les rives où la rivière poursuit son mouvement lui offrent un refuge.
 Elle marche, s'arrête, regarde l'eau.
 Le vent passe dans les feuillages.
 Les pensées s'éloignent un peu.
