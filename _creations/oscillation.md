@@ -91,7 +91,6 @@ une sonorité laisse sa trace, une impression demande encore à être comprise.
 Le temps des obligations et celui de la vie intérieure ne coïncident pas toujours.
 
 Tout ce qui a été recueilli finit pourtant par trouver une issue dans les pensées, les textes, les musiques.  
-Au moment de créer, le but n'est pas toujours clair.  
 Un mot est déplacé, des sons se superposent, une nuance se modifie ; parfois, il faut revenir en arrière.  
 Peu à peu, les sensations trouvent leur chemin dans l'écriture ou dans la musique.  
 Ainsi prend forme ce qui, jusque-là, n'avait vécu qu'en elle.
