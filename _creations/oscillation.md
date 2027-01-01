@@ -102,7 +102,7 @@ Elle continuera de s'attarder là où d'autres passent, de recueillir ce qui ne 
 
 Elle restera là encore un moment, dans cette douce oscillation.
 
-Le monde autour d'elle aura changé de lumière.
+Il lui faudra peu de chose pour que le monde entier tienne dans ce paysage intemporel et opalescent.
 
 ---
 
