@@ -26,7 +26,7 @@ Le silence a pour elle une texture, une température, une profondeur.
 C'est avec tout son être qu'elle le regarde.  
 
 Au milieu d'une promenade, une branche agitée par le vent suffit parfois à l'arrêter.  
-Son regard s'attarde, pense à la sève, à cette circulation invisible qui nourrit l'arbre sans jamais se montrer.  
+Elle pense à la sève, à cette circulation invisible qui nourrit l'arbre sans jamais se montrer.  
 Les racines aussi la fascinent, avec leurs formes tortueuses qui s'enfoncent dans la terre et tracent des galeries obscures, explorant le sol à tâtons.  
 Toute une vie souterraine avance ainsi sans lumière, pousse, contourne les obstacles et s'étend comme des veines sous une peau terreuse.  
 
