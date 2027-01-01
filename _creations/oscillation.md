@@ -56,7 +56,6 @@ L'esprit poursuit ses constructions tandis que les sens vivent ailleurs.
 Ils cohabitent, se contrarient, se surprennent.
 Une pensée que l'on croyait achevée revient sous un autre jour ; un être que l'on pensait avoir compris révèle soudain une profondeur inattendue.
 Les impressions se superposent, parfois se contredisent.
-Le monde présente rarement ses contours définitifs.
 
 Dans les rencontres, son attention s'attarde sur ce qui accompagne les paroles.
 Une hésitation, un sourire qui n'atteint pas les yeux, une inflexion presque imperceptible.
@@ -98,7 +97,7 @@ Ce qui n'avait jusque-là existé qu'en elle prend corps.
 Il y aura toujours cette tête qui fouille les idées et cette sensibilité qui s'émeut d'un rayon de soleil.
 L'envie de descendre dans les profondeurs et le besoin de rester parfois à la surface, à regarder les reflets.
 
-Elle continuera de s'attarder là où d'autres passent, de recueillir ce qui ne se dit pas, de se laisser distraire par la beauté imprévue d'une chose.
+Elle s'attardera encore là où d'autres passent, à recueillir ce qui ne se dit pas, à se laisser distraire par la beauté imprévue d'une chose.
 
 Elle restera là encore un moment, dans cette douce oscillation.
 
