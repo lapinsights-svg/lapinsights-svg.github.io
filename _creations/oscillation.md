@@ -47,7 +47,7 @@ Un oiseau chante dans le jardin.
 L'odeur de la terre monte après la pluie.
 Elle reste là, suspendue à ces riens.
 
-Parfois aussi, le monde semble s'ouvrir dans une clarté soudaine.
+Parfois aussi, lune fulgurance la foudroie dans une clarté soudaine.
 Elle se sent devenir diaphane, presque transparente, comme une nappe lumineuse qui se dilate dans l'air et semble abolir les limites de son corps.
 Il ne reste alors ni pensée à poursuivre ni question à résoudre.
 Seulement cette étrange sensation d'être traversée par le monde.
