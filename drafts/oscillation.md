@@ -4,6 +4,7 @@ date: 2027-01-01
 layout: article
 resume: "Entre perception du monde, vie intérieure et création."
 title: "Celle qui voit avec tout son être"
+og_image: /statics/images/creations/oscillation.webp
 ---
 
 
