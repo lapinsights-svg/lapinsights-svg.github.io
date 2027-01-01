@@ -40,7 +40,6 @@ Les apparences lui suffisent rarement.
 Il lui faut comprendre ce qui tient les choses ensemble, retrouver les articulations cachées sous leur surface.  
 Démonter une construction intellectuelle, remonter aux origines d'une croyance,   
 déceler les contradictions sous les discours bien ordonnés : autant de chemins qu'elle aime emprunter.  
-Une question peut l'accompagner longtemps ; mieux vaut la laisser ouverte que l'abandonner à une explication qui ne résiste pas à l'examen.  
 
 Et pourtant, toute cette architecture peut s'effondrer devant presque rien :  
 une lumière sur le parquet, le chant d'un oiseau, l'odeur de la terre après la pluie.  
