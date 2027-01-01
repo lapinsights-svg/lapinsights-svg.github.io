@@ -42,7 +42,7 @@ Une question peut l'accompagner longtemps, sans qu'elle éprouve le besoin de lu
 
 Pourtant, toute cette architecture s'efface parfois devant presque rien : une lumière sur le parquet, le chant d'un oiseau, l'odeur de la terre après la pluie.
 Les profondeurs de la réflexion cèdent alors devant la contemplation d'une chose minuscule.
-Il arrive aussi qu'une émotion la saisisse avec une telle intensité qu'elle se sente devenir diaphane, presque transparente, comme une nappe lumineuse qui se dilate dans l'air et semble abolir les limites de son corps.
+Il arrive aussi qu'une fulgurance la saisisse avec une telle intensité qu'elle se sente devenir diaphane, presque transparente, comme une nappe lumineuse qui se dilate dans l'air et semble abolir les limites de son corps.
 
 L'esprit poursuit ses constructions tandis que les sens vivent ailleurs.
 Ils cohabitent, se contrarient, se surprennent.
