@@ -58,7 +58,7 @@ Les impressions contradictoires peuvent demeurer ensemble, sans qu'il soit néce
 Le monde présente rarement ses contours définitifs.
 
 Cette manière de recevoir les choses se retrouve dans les rencontres.  
-Les paroles sont écoutées, mais l'attention reste aussi suspendue à ce qui les accompagne :   
+Les paroles sont écoutées, mais l'attention reste aussi suspendue à ce qui les accompagne :    
 une hésitation, un sourire qui n’atteint pas les yeux, une inflexion presque imperceptible.  
 Une tristesse se devine parfois derrière une conversation ordinaire.  
 Certaines rencontres continuent d'habiter longtemps la mémoire.  
@@ -72,7 +72,7 @@ Ne demeure que cette sensation : quelque part, une eau s'est troublée.
 
 Alors vient le besoin de se retirer.
 
-Les chemins bordés d'arbres, les endroits où la lumière passe entre les branches,  
+Les chemins bordés d'arbres, les endroits où la lumière passe entre les branches,   
 les rives où le fleuve poursuit son mouvement lui offrent un refuge.  
 Là, personne ne lui demande d'être disponible, de répondre, de s'expliquer.  
 Les impressions peuvent retomber, le fil des pensées se renouer.  
@@ -80,14 +80,14 @@ Une musique accompagne ce retour à soi, jusqu'à ce que le temps perde un peu d
 
 Pour autant, l'isolement ne lui convient pas davantage.  
 Les rencontres véritables lui sont précieuses, comme les conversations   
-qui s'aventurent loin des banalités et les esprits qui ne craignent pas de se contredire.
+qui s'aventurent loin des banalités et les esprits qui ne craignent pas de se contredire.  
 Une part joueuse demeure, avec son humour parfois irrévérencieux,   
 son goût pour les décalages et cette façon de ne pas prendre au sérieux ce qui se prend trop au sérieux.  
 La gravité n'a jamais eu le dernier mot : après tout, les êtres ne sont-ils pas faits de plusieurs textures ?
 
-La vie ordinaire impose son rythme, auquel il faut bien se plier.  
+La vie ordinaire impose son rythme, auquel il faut bien se plier.   
 Elle s'y emploie, mais l'attention emprunte souvent d'autres chemins.  
-Pendant que les heures s'organisent, une conversation se poursuit en elle, une idée revient,   
+Pendant que les heures s'organisent, une conversation se poursuit en elle, une idée revient,  
 une sonorité laisse sa trace, une impression demande encore à être comprise.  
 Le temps des obligations et celui de la vie intérieure ne coïncident pas toujours.
 
