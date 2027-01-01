@@ -7,7 +7,6 @@ title: "Celle qui voit avec tout son être"
 og_image: /statics/images/creations/oscillation.webp
 ---
 
-
 <div class="article-video">
   <video
     autoplay
